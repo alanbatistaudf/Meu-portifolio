@@ -3,19 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio | Alan Batista</title>
+    <meta name="description" content="Portfólio de Alan Batista, Consultor de Vendas Samsung e estudante de Análise e Desenvolvimento de Sistemas.">
+    <title>Alan Batista — Consultor de Vendas Samsung & Desenvolvedor em Formação</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <div class="fundo-grid" aria-hidden="true"></div>
+
     <header class="cabecalho">
         <nav class="menu">
-            <span class="logo">Alan<span>.dev</span></span>
-            <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰</button>
+            <a href="#sobre" class="logo">ALAN<span> BATISTA</span></a>
+            <button class="btn-menu" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+                <span class="barra"></span>
+                <span class="barra"></span>
+                <span class="barra"></span>
+            </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#sobre">Sobre Mim</a></li>
-                <li><a href="#profissional">Carreira & Estudos</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#sobre">Início</a></li>
+                <li><a href="#profissional">Trajetória</a></li>
+                <li><a href="#hobbies">Estilo de Vida</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
@@ -25,57 +32,63 @@
         <!-- Seção Principal -->
         <section id="sobre" class="hero">
             <div class="hero-conteudo">
-                <img src="img/perfil.jpg" alt="Foto de Alan Batista" class="foto-perfil" onerror="this.src='https://via.placeholder.com/180/0f172a/38bdf8?text=Alan'">
-                <h1>Olá, eu sou o <span>Alan Batista</span></h1>
-                <p class="subtitulo">Consultor de Vendas Samsung & Estudante de Análise e Desenvolvimento de Sistemas</p>
-                <button id="btn-saudacao" class="btn-primario">Clique para uma mensagem</button>
-                <p id="mensagem-interativa" class="msg-oculta"></p>
+                <div class="moldura-foto">
+                    <img src="img/foto.jpeg" alt="Foto de Alan Batista" class="foto-perfil">
+                </div>
+                <p class="tag">CONSULTOR DE VENDAS SAMSUNG · ADS UDF</p>
+                <h1>Alan <span>Batista</span></h1>
+                <p class="subtitulo">Tecnologia como ferramenta de transformação. Na balança comercial, conectando pessoas aos melhores ecossistemas. Na graduação, construindo o futuro com código.</p>
+                <a href="https://wa.me/556182162303?text=Olá%20Alan!%20Vim%20pelo%20seu%20portfólio." target="_blank" rel="noopener" class="btn-primario">Iniciar conexão</a>
             </div>
         </section>
 
         <!-- Seção Profissional e Acadêmica -->
         <section id="profissional" class="secao">
-            <h2>Trajetória</h2>
+            <h2 class="titulo-secao">Trajetória</h2>
             <div class="cards-grid">
-                <div class="card">
-                    <h3>💼 Área Comercial</h3>
-                    <p>Atuo como <strong>Consultor de Vendas Samsung</strong>, ajudando clientes a encontrarem as melhores soluções em tecnologia, smartphones e ecossistema conectado, sempre focado em resultados e atendimento de excelência.</p>
-                </div>
-                <div class="card">
-                    <h3>💻 Formação em Tecnologia</h3>
-                    <p>Graduando em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> pelo Centro Universitário UDF, desenvolvendo habilidades em programação, bancos de dados e desenvolvimento web.</p>
-                </div>
+                <article class="card reveal">
+                    <div class="card-indicador"></div>
+                    <h3>Área Comercial</h3>
+                    <p class="card-tag">SAMSUNG · EXPERIÊNCIA ATUAL</p>
+                    <p>Consultor de Vendas Samsung, ajudando clientes a encontrarem as melhores soluções em tecnologia, smartphones e ecossistema conectado, com foco em resultados e atendimento de excelência.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-indicador"></div>
+                    <h3>Formação em Tecnologia</h3>
+                    <p class="card-tag">UDF · EM ANDAMENTO</p>
+                    <p>Graduando em Análise e Desenvolvimento de Sistemas pelo Centro Universitário UDF, desenvolvendo habilidades em programação, bancos de dados e desenvolvimento web.</p>
+                </article>
             </div>
         </section>
 
         <!-- Seção Hobbies -->
         <section id="hobbies" class="secao secao-escura">
-            <h2>O que eu curto fazer (Hobbies)</h2>
-            <p class="descricao-secao">Nem só de metas e códigos vive o homem. No meu tempo livre, gosto de aproveitar a vida com movimento e boa companhia:</p>
-            
+            <h2 class="titulo-secao">Estilo de Vida</h2>
+            <p class="descricao-secao">Nem só de metas e códigos vive o homem. No tempo livre, movimento e boa companhia:</p>
+
             <div class="hobbies-grid">
-                <div class="hobby-item">
-                    <span class="emoji">⚽</span>
-                    <h3>Jogar Futsal</h3>
+                <div class="hobby-item reveal">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5 16 10.2 14.5 14.8H9.5L8 10.2 12 7.5Z"/><path d="M12 7.5V3M14.5 14.8 17.8 18M9.5 14.8 6.2 18M16 10.2l4.4-1.4M8 10.2 3.6 8.8"/></svg>
+                    <h3>Futsal</h3>
                     <p>Competitividade, trabalho em equipe e energia dentro de quadra.</p>
                 </div>
-                <div class="hobby-item">
-                    <span class="emoji">🎮</span>
+                <div class="hobby-item reveal">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="10" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11" r="0.5"/><circle cx="18.5" cy="13.5" r="0.5"/></svg>
                     <h3>Videogame</h3>
                     <p>Partidas online, futebol virtual e boas histórias para relaxar.</p>
                 </div>
-                <div class="hobby-item">
-                    <span class="emoji">🎬</span>
+                <div class="hobby-item reveal">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 9 18-5M10 5.5 12.5 3M15.5 4.2 18 2"/><path d="M10.5 12.2v4.2l3.8-2.1-3.8-2.1Z"/></svg>
                     <h3>Cinema</h3>
                     <p>Acompanhar os grandes lançamentos nas telonas.</p>
                 </div>
-                <div class="hobby-item">
-                    <span class="emoji">🍻</span>
-                    <h3>Barzinhos & Passeios</h3>
+                <div class="hobby-item reveal">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.5-6.5-10.5a6.5 6.5 0 1 1 13 0C18.5 15.5 12 21 12 21Z"/><circle cx="12" cy="10.3" r="2.3"/></svg>
+                    <h3>Passeios</h3>
                     <p>Conhecer lugares novos e resenhar com os amigos.</p>
                 </div>
-                <div class="hobby-item">
-                    <span class="emoji">🎤</span>
+                <div class="hobby-item reveal">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5V6l11-2.5V16"/><circle cx="6.5" cy="18.5" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
                     <h3>Shows</h3>
                     <p>Curtir música ao vivo e a energia de grandes eventos.</p>
                 </div>
@@ -84,6 +97,13 @@
     </main>
 
     <footer id="contato" class="rodape">
+        <h2 class="titulo-rodape">Vamos nos conectar</h2>
+        <div class="rodape-links">
+            <a href="mailto\:alanbatista1@yahoo.com">E-mail</a>
+            <a href="https://www.linkedin.com/in/alan-batista-b6813b285" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/alanbatistaudf" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://wa.me/556182162303" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
         <p>Desenvolvido por <strong>Alan Batista dos Santos</strong> — Projeto Final ADS (UDF)</p>
         <p class="ano" id="ano-atual"></p>
     </footer>
