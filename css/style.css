@@ -368,16 +368,36 @@ a.btn-primario {
 }
 
 .rodape-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
     color: var(--destaque);
     text-decoration: none;
     font-size: 0.85rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     border-bottom: 1px solid transparent;
-    transition: border-color 0.3s;
+    transition: border-color 0.3s, color 0.3s;
 }
 
 .rodape-links a:hover { border-color: var(--destaque); }
+
+/* Ícones do rodapé: e-mail em linha, logos de marca preenchidos */
+.rodape-links a:first-child svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--destaque);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.rodape-links a svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--destaque);
+}
 
 .rodape > p { color: var(--texto-suave); font-size: 0.85rem; }
 
