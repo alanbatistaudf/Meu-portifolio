@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Alan Batista</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <nav class="menu">
+            <span class="logo">Alan<span>.dev</span></span>
+            <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#profissional">Carreira & Estudos</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Principal -->
+        <section id="sobre" class="hero">
+            <div class="hero-conteudo">
+                <img src="img/perfil.jpg" alt="Foto de Alan Batista" class="foto-perfil" onerror="this.src='https://via.placeholder.com/180/0f172a/38bdf8?text=Alan'">
+                <h1>Olá, eu sou o <span>Alan Batista</span></h1>
+                <p class="subtitulo">Consultor de Vendas Samsung & Estudante de Análise e Desenvolvimento de Sistemas</p>
+                <button id="btn-saudacao" class="btn-primario">Clique para uma mensagem</button>
+                <p id="mensagem-interativa" class="msg-oculta"></p>
+            </div>
+        </section>
+
+        <!-- Seção Profissional e Acadêmica -->
+        <section id="profissional" class="secao">
+            <h2>Trajetória</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>💼 Área Comercial</h3>
+                    <p>Atuo como <strong>Consultor de Vendas Samsung</strong>, ajudando clientes a encontrarem as melhores soluções em tecnologia, smartphones e ecossistema conectado, sempre focado em resultados e atendimento de excelência.</p>
+                </div>
+                <div class="card">
+                    <h3>💻 Formação em Tecnologia</h3>
+                    <p>Graduando em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> pelo Centro Universitário UDF, desenvolvendo habilidades em programação, bancos de dados e desenvolvimento web.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Hobbies -->
+        <section id="hobbies" class="secao secao-escura">
+            <h2>O que eu curto fazer (Hobbies)</h2>
+            <p class="descricao-secao">Nem só de metas e códigos vive o homem. No meu tempo livre, gosto de aproveitar a vida com movimento e boa companhia:</p>
+            
+            <div class="hobbies-grid">
+                <div class="hobby-item">
+                    <span class="emoji">⚽</span>
+                    <h3>Jogar Futsal</h3>
+                    <p>Competitividade, trabalho em equipe e energia dentro de quadra.</p>
+                </div>
+                <div class="hobby-item">
+                    <span class="emoji">🎮</span>
+                    <h3>Videogame</h3>
+                    <p>Partidas online, futebol virtual e boas histórias para relaxar.</p>
+                </div>
+                <div class="hobby-item">
+                    <span class="emoji">🎬</span>
+                    <h3>Cinema</h3>
+                    <p>Acompanhar os grandes lançamentos nas telonas.</p>
+                </div>
+                <div class="hobby-item">
+                    <span class="emoji">🍻</span>
+                    <h3>Barzinhos & Passeios</h3>
+                    <p>Conhecer lugares novos e resenhar com os amigos.</p>
+                </div>
+                <div class="hobby-item">
+                    <span class="emoji">🎤</span>
+                    <h3>Shows</h3>
+                    <p>Curtir música ao vivo e a energia de grandes eventos.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="rodape">
+        <p>Desenvolvido por <strong>Alan Batista dos Santos</strong> — Projeto Final ADS (UDF)</p>
+        <p class="ano" id="ano-atual"></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
