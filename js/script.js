@@ -1,36 +1,33 @@
-// 1. Menu Mobile Responsivo (Abre e fecha no celular)
+// 1. Menu mobile
 const btnMenu = document.getElementById('btn-menu');
 const navLinks = document.getElementById('nav-links');
 
 btnMenu.addEventListener('click', () => {
-    navLinks.classList.toggle('ativo');
+    const aberto = navLinks.classList.toggle('ativo');
+    btnMenu.classList.toggle('aberto', aberto);
+    btnMenu.setAttribute('aria-expanded', aberto);
 });
 
-// Fecha o menu automaticamente ao clicar em um link
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('ativo');
+        btnMenu.classList.remove('aberto');
+        btnMenu.setAttribute('aria-expanded', 'false');
     });
 });
 
-// 2. Interação no botão da página inicial
-const btnSaudacao = document.getElementById('btn-saudacao');
-const msgInterativa = document.getElementById('mensagem-interativa');
+// 2. Ano automático no rodapé
+document.getElementById('ano-atual').textContent =
+    `© ${new Date().getFullYear()} — Todos os direitos reservados.`;
 
-btnSaudacao.addEventListener('click', () => {
-    const hora = new Date().getHours();
-    let saudacao = 'Olá';
+// 3. Revelar elementos ao rolar a página
+const observador = new IntersectionObserver(entradas => {
+    entradas.forEach(entrada => {
+        if (entrada.isIntersecting) {
+            entrada.target.classList.add('visivel');
+            observador.unobserve(entrada.target);
+        }
+    });
+}, { threshold: 0.15 });
 
-    if (hora >= 5 && hora < 12) {
-        saudacao = 'Bom dia';
-    } else if (hora >= 12 && hora < 18) {
-        saudacao = 'Boa tarde';
-    } else {
-        saudacao = 'Boa noite';
-    }
-
-    msgInterativa.textContent = `${saudacao}, Prof. Eliel! Obrigado por visitar meu portfólio.`;
-});
-
-// 3. Atualiza o ano no rodapé automaticamente
-document.getElementById('ano-atual').textContent = `© ${new Date().getFullYear()} - Todos os direitos reservados.`;
+document.querySelectorAll('.reveal').forEach(el => observador.observe(el));
